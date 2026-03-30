@@ -1,6 +1,6 @@
 "use client";
-import { useGlobalState } from "@/app/context/globalProvider";
-import { edit, trash } from "@/app/utils/Icons";
+import { useGlobalState } from "../../context/globalProvider";
+import { edit, trash } from "../../utils/Icons" ;
 import { Task } from "@prisma/client";
 import React from "react";
 import styled from "styled-components";
