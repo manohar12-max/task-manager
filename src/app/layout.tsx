@@ -5,8 +5,9 @@ import Sidebar from "./components/Sidebar/Sidebar";
 import GlobalStylesProvider from "./providers/GlobalStylesProvider";
 import ContextProvider from "./providers/ContextProvider";
 import { ClerkProvider } from "@clerk/nextjs";
-import { auth } from "@clerk/nextjs/server";
+
 import NextTopLoader from "nextjs-toploader";
+import { auth } from "@clerk/nextjs/server";
 const nunito = Nunito({
   weight:["400", "500","600","700","800"],
    subsets: ["latin"] });
