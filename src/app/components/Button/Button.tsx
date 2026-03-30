@@ -63,15 +63,55 @@ const ButtonStyled = styled.button`
   color: ${(props) => props.theme.colorGrey2};
   z-index: 5;
   cursor: pointer;
-
+  background-color: ${(props) => props.theme.colorButton};
+  border: 1px solid ${(props) => props.theme.colorGrey2};
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
   transition: all 0.55s ease-in-out;
-
+  &:hover {
+    background-color: ${(props) => props.theme.colorGrey2};
+    color: ${(props) => props.theme.colorGrey0};
+    i {
+      color: ${(props) => props.theme.colorGrey0};
+    }
+  }
+  &:active {
+    background-color: ${(props) => props.theme.colorGrey2};
+    color: ${(props) => props.theme.colorGrey0};
+    i {
+      color: ${(props) => props.theme.colorGrey0};
+    }
+  }
+  &:focus {
+    background-color: ${(props) => props.theme.colorGrey2};
+    color: ${(props) => props.theme.colorGrey0};
+    i {
+      color: ${(props) => props.theme.colorGrey0};
+    }
+  }
+  &:disabled {
+    background-color: ${(props) => props.theme.colorGrey2};
+    color: ${(props) => props.theme.colorGrey0};
+    i {
+      color: ${(props) => props.theme.colorGrey0};
+    }
+  }
   i {
     margin-right: 1rem;
     color: ${(props) => props.theme.colorGrey2};
     font-size: 1.5rem;
     transition: all 0.55s ease-in-out;
   }
+  &:hover {
+    color: ${(props) => props.theme.colorGrey0};
+    i {
+      color: ${(props) => props.theme.colorGrey0};
+    }
+  }
+
+
 
   &:hover {
     color: ${(props) => props.theme.colorGrey0};
@@ -80,5 +120,6 @@ const ButtonStyled = styled.button`
     }
   }
 `;
+
 
 export default Button;
